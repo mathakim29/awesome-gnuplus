@@ -1,0 +1,219 @@
+## Awesome GNU-ternatives
+
+
+[cols="1,3", options="header"]
+|===
+| Tool | Description
+
+| https://github.com/BurntSushi/ripgrep[`ripgrep`] (`rg`)
+| Replaces `grep`. Fast recursive regex search that respects `.gitignore` by default.
+
+| https://github.com/sharkdp/fd[`fd`]
+| Replaces `find`. Simple, parallel file finder with sensible defaults.
+
+| https://github.com/sharkdp/bat[`bat`]
+| Replaces `cat`. File viewer with syntax highlighting, line numbers, and git diff markers.
+
+| https://github.com/eza-community/eza[`eza`]
+| Replaces `ls`. Modern directory listing with icons, colors, tree view, and git status.
+
+| https://github.com/ajeetdsouza/zoxide[`zoxide`] (`z`)
+| Replaces `cd`. Smarter directory jumper ranked by frequency and recency.
+
+| https://github.com/chmln/sd[`sd`]
+| Replaces `sed`. Intuitive find-and-replace using standard regex syntax.
+
+| https://github.com/bootandy/dust[`dust`]
+| Replaces `du`. Visual, intuitive disk usage analyzer.
+
+| https://github.com/muesli/duf[`duf`]
+| Replaces `df`. Clean, colorized disk-free and mount overview.
+
+| https://github.com/dalance/procs[`procs`]
+| Replaces `ps`. Modern process viewer with keyword search and tree mode.
+
+| https://github.com/sachaos/viddy[`viddy`]
+| Replaces `watch`. Repeating command watcher with diff highlighting and time-travel pager.
+
+| https://github.com/dandavison/delta[`delta`]
+| Replaces `diff`. Syntax-highlighted pager for git and file diffs.
+
+| https://github.com/XAMPPRocky/tokei[`tokei`]
+| Replaces `wc` (code). Fast lines-of-code counter broken down by language.
+
+| https://github.com/dundee/gdu[`gdu`]
+| Replaces `du` / `ncdu`. Fast interactive TUI disk usage analyzer.
+
+| https://github.com/umlx5h/gtrash[`gtrash`]
+| Replaces `rm`. Safe trash CLI manager with interactive restore support.
+
+| https://github.com/junegunn/fzf[`fzf`]
+| General-purpose interactive command-line fuzzy finder for files, history, and streams.
+
+| https://github.com/sharkdp/hyperfine[`hyperfine`]
+| Replaces `time`. Command-line benchmarking tool with statistical analysis and warmup runs.
+
+| https://github.com/tealdeer-rs/tealdeer[`tealdeer`] (`tldr`)
+| Replaces `man` for quick lookups. Fast client for community-driven, example-focused command cheat sheets.
+
+| https://github.com/ClementTsang/bottom[`bottom`] (`btm`)
+| Replaces `top` / `htop`. Cross-platform graphical resource and process monitor in the terminal.
+
+| https://github.com/mgdm/htmlq[`htmlq`]
+| Like `jq`, but for HTML. Uses CSS selectors to extract content from HTML files.
+
+| https://github.com/mikefarah/yq[`yq`]
+| Like `jq`, but for YAML, JSON, XML, and TOML processing.
+
+| https://github.com/dathere/qsv[`qsv`]
+| Fast CSV toolkit for indexing, slicing, analyzing, and joining large tabular files.
+
+| https://github.com/ouch-org/ouch[`ouch`]
+| Replaces `tar` / `zip` / `unzip`. Painless compression and decompression across archive formats with one syntax.
+
+| https://github.com/ducaale/xh[`xh`]
+| Friendly, fast HTTP client for sending requests and inspecting APIs in the terminal.
+
+| https://github.com/denisidoro/navi[`navi`]
+| Interactive command-line cheat-sheet tool that lets you browse and execute parameterized commands.
+
+| https://github.com/atuinsh/atuin[`atuin`]
+| Replaces shell `history`. Syncs, searches, and tracks shell history in an SQLite database with rich context.
+
+| https://github.com/watchexec/watchexec[`watchexec`]
+| Executes commands in response to file modifications in a directory.
+
+| https://github.com/Canop/broot[`broot`]
+| Interactive tree-view directory navigator and fuzzy file explorer.
+
+| https://github.com/sxyazi/yazi[`yazi`]
+| Blazing-fast async terminal file manager with image previews and bulk renaming.
+
+| https://github.com/Wilfred/difftastic[`difftastic`] (`difft`)
+| Structural diff tool that compares files based on syntax trees rather than line-by-line text.
+
+| https://github.com/rs/curlie[`curlie`]
+| Frontend to `curl` combining `httpie` ease-of-use with `curl` features and performance.
+
+| https://github.com/jesseduffield/lazygit[`lazygit`]
+| Simple, keyboard-driven terminal UI for managing Git repositories, staging, and rebasing.
+
+| https://github.com/jesseduffield/lazydocker[`lazydocker`]
+| Terminal UI for managing Docker and Docker Compose containers, logs, and images.
+
+| https://github.com/casey/just[`just`]
+| Handy command runner for saving and executing project-specific commands (simpler alternative to `make`).
+
+| https://github.com/charmbracelet/glow[`glow`]
+| Terminal-based Markdown reader and renderer with clean styling and paging.
+
+| https://github.com/charmbracelet/gum[`gum`]
+| Collection of styled, interactive prompts (inputs, spinners, confirmations, filters) for shell scripts.
+
+| https://github.com/charmbracelet/vhs[`vhs`]
+| Records terminal sessions into GIFs or videos using declarative `.tape` script files.
+
+| https://github.com/cheat/cheat[`cheat`]
+| Lets you create, edit, and view interactive personal cheat sheets on the command line.
+
+| https://github.com/chubin/cheat.sh[`cheat.sh`] / https://github.com/sharkdp/pastel[`pastel`]
+| Tool to generate, analyze, convert, and manipulate colors directly in the terminal.
+
+| https://github.com/bensadeh/tailspin[`tailspin`] (`tspin`)
+| Log file highlighter that colorizes numbers, dates, IP addresses, UUIDs, and URLs on the fly.
+
+| https://github.com/noborus/ov[`ov`]
+| Replaces `less`. Feature-rich terminal pager with column mode, live follow, and regex filtering.
+
+| https://github.com/theryangeary/choose[`choose`]
+| Replaces `cut` and parts of `awk`. Human-friendly column and slice selector with Python-like indexing.
+
+| https://github.com/Byron/dua-cli[`dua-cli`] (`dua`)
+| Fast disk usage analyzer with an interactive deletion mode for quickly clearing space.
+
+| https://github.com/lsd-rs/lsd[`lsd`]
+| Replaces `ls`. Directory listing tool with Nerd Font icons, colors, and tree formatting.
+
+| https://github.com/imsnif/bandwhich[`bandwhich`]
+| Terminal bandwidth utilization tool displaying real-time network usage by process, connection, and host.
+
+| https://github.com/nxtrace/NTrace-core[`nexttrace`]
+| Replaces `traceroute`. Fast visual route tracking CLI with IP geolocation info.
+
+| https://github.com/mr-karan/doggo[`doggo`]
+| Replaces `dig`. Modern DNS lookup client with human-readable output, JSON, and DoH/DoT support.
+
+| https://github.com/caddyserver/caddy[`caddy`]
+| Powerful, single-binary web server and reverse proxy with automatic HTTPS.
+
+| https://github.com/junegunn/gping[`gping`] / https://github.com/orf/gping[`gping`]
+| Replaces `ping`. Plots live ping response times as a real-time graph in the terminal.
+
+| https://github.com/yamafaktory/jnv[`jnv`]
+| Interactive JSON filter and viewer providing a live split-screen TUI for writing `jq` queries.
+
+| https://github.com/starship/starship[`starship`]
+| Minimal, blazing-fast, and endlessly customizable cross-shell prompt.
+
+| https://github.com/pemistahl/grex[`grex`]
+| Generates regular expressions automatically from user-provided test cases.
+
+| https://github.com/jhspetersson/fselect[`fselect`]
+| Replaces `find`. Searches for files using SQL-like queries.
+
+| https://github.com/sharkdp/hexyl[`hexyl`]
+| Replaces `xxd` / `hexdump`. Command-line hex viewer that colorizes different byte categories.
+
+| https://github.com/FiloSottile/age[`age`]
+| Replaces `gpg` for basic encryption. Simple, modern, and secure file encryption tool with explicit keys.
+
+| https://github.com/schollz/croc[`croc`]
+| Easily and securely sends files and folders between any two computers via a relay code.
+
+| https://github.com/svenstaro/miniserve[`miniserve`]
+| Serve files and directories over HTTP with a single command, featuring drag-and-drop uploads and auth.
+
+| https://github.com/antonmedv/fx[`fx`]
+| Interactive terminal JSON viewer with collapsible nodes and JavaScript-based filtering.
+
+| https://github.com/TomWright/dasel[`dasel`]
+| Query and update data structures across JSON, YAML, TOML, XML, and CSV with a single selector syntax.
+
+| https://github.com/johnkerl/miller[`miller`] (`mlr`)
+| Like `awk`, `sed`, `cut`, `join`, and `sort` combined for CSV, TSV, and JSON data.
+
+| https://github.com/rcoh/angle-grinder[`angle-grinder`] (`agrind`)
+| Slices, dices, and aggregates structured log files on the command line in real time.
+
+| https://github.com/fujiapple852/trippy[`trippy`] (`trip`)
+| Replaces `traceroute` / `mtr`. Combines network tracing and ping into a live, interactive TUI.
+
+| https://github.com/BLAKE3-team/BLAKE3[`b3sum`]
+| Replaces `sha256sum` / `md5sum`. Ultra-fast cryptographic file hashing using the BLAKE3 algorithm.
+
+| https://github.com/rclone/rclone[`rclone`]
+| Like `rsync` for cloud storage. Syncs and manages files across 40+ cloud providers.
+
+| https://github.com/x-motemen/ghq[`ghq`]
+| Manages remote Git repository clones in a clean, consistent local directory structure.
+
+| https://github.com/extrawurst/gitui[`gitui`]
+| Blazing-fast, keyboard-driven terminal UI for staging, committing, and navigating Git repos.
+
+| https://github.com/boyter/scc[`scc`]
+| Replaces `wc` (code). Fast lines-of-code counter with cyclomatic complexity estimates.
+
+| https://github.com/wagoodman/dive[`dive`]
+| Inspects Docker image layers interactively to uncover wasted space and optimize image size.
+
+| https://github.com/veeso/termscp[`termscp`]
+| Feature-rich terminal file transfer client supporting SFTP, SCP, FTP, S3, and WebDAV.
+
+| https://github.com/pvolok/mprocs[`mprocs`]
+| Runs multiple long-lived commands in parallel inside a single terminal window with individual log panes.
+
+| https://github.com/eugenmayer/mkcert[`mkcert`]
+| Creates locally trusted HTTPS development certificates with zero configuration.
+
+|===
+
